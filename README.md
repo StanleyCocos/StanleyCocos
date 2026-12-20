@@ -9,5 +9,4 @@
 
 ### 🌟 Achievements
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=StanleyCocos
-&theme=prussian&include_all_commits=true&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=StanleyCocos&theme=prussian&include_all_commits=true&hide_border=true)
